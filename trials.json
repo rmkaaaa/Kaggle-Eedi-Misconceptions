@@ -1,3 +1,6 @@
 {
-  "frequency": 0.03051445106525158
+  "frequency": 0.03051445106525158,
+  "subject_word_catalog": 0.08163219827758135,
+  "subject_word_neighbors": 0.20865781059524993,
+  "subject_word_sharp": 0.20931205797145347
 }
