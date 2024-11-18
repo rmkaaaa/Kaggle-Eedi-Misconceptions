@@ -5,5 +5,8 @@
   "subject_word_sharp": 0.20931205797145347,
   "subject_char_catalog": 0.09160997549768227,
   "subject_char_neighbors": 0.20689523698261142,
-  "subject_char_sharp": 0.21223300537984008
+  "subject_char_sharp": 0.21223300537984008,
+  "topic_word_catalog": 0.10794356641295627,
+  "topic_word_neighbors": 0.2977323976239274,
+  "topic_word_sharp": 0.30471712747286206
 }
