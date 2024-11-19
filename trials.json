@@ -11,5 +11,8 @@
   "topic_word_sharp": 0.30471712747286206,
   "topic_char_catalog": 0.15073108373163516,
   "topic_char_neighbors": 0.27748293798316287,
-  "topic_char_sharp": 0.3063764656042403
+  "topic_char_sharp": 0.3063764656042403,
+  "question_word_catalog": 0.09072543506840036,
+  "question_word_neighbors": 0.2649800886753345,
+  "question_word_sharp": 0.2620988688617725
 }
