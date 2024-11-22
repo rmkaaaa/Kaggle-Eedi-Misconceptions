@@ -17,5 +17,8 @@
   "question_word_sharp": 0.2620988688617725,
   "question_char_catalog": 0.1207835579999517,
   "question_char_neighbors": 0.2652105765224901,
-  "question_char_sharp": 0.2873150192295558
+  "question_char_sharp": 0.2873150192295558,
+  "wrong_word_catalog": 0.041334436042589066,
+  "wrong_word_neighbors": 0.0848055397262845,
+  "wrong_word_sharp": 0.07932840499551295
 }
