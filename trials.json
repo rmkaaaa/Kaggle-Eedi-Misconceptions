@@ -23,5 +23,8 @@
   "wrong_word_sharp": 0.07932840499551295,
   "wrong_char_catalog": 0.045419324814496134,
   "wrong_char_neighbors": 0.12687242431268766,
-  "wrong_char_sharp": 0.12843346272238043
+  "wrong_char_sharp": 0.12843346272238043,
+  "answers_word_catalog": 0.046111843617061325,
+  "answers_word_neighbors": 0.10637214837598451,
+  "answers_word_sharp": 0.10029440247423664
 }
