@@ -32,5 +32,8 @@
   "answers_char_sharp": 0.1367457956384472,
   "context_word_catalog": 0.1273054848641493,
   "context_word_neighbors": 0.3186480692975681,
-  "context_word_sharp": 0.3249008107353476
+  "context_word_sharp": 0.3249008107353476,
+  "context_char_catalog": 0.16028138502185904,
+  "context_char_neighbors": 0.2971995755512412,
+  "context_char_sharp": 0.3233394647841904
 }
