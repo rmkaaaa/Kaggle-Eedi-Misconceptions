@@ -35,5 +35,8 @@
   "context_word_sharp": 0.3249008107353476,
   "context_char_catalog": 0.16028138502185904,
   "context_char_neighbors": 0.2971995755512412,
-  "context_char_sharp": 0.3233394647841904
+  "context_char_sharp": 0.3233394647841904,
+  "pair_word_catalog": 0.10988471295344913,
+  "pair_word_neighbors": 0.2776571411450348,
+  "pair_word_sharp": 0.2708619116265702
 }
