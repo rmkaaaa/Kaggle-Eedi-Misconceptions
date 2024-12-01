@@ -44,5 +44,8 @@
   "pair_char_sharp": 0.29214436891968537,
   "full_word_catalog": 0.16492532969051865,
   "full_word_neighbors": 0.3233208302637612,
-  "full_word_sharp": 0.3310948503252004
+  "full_word_sharp": 0.3310948503252004,
+  "full_char_catalog": 0.1882550111024326,
+  "full_char_neighbors": 0.28833182533723206,
+  "full_char_sharp": 0.3337619073241124
 }
